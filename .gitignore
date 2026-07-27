@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 프론트엔드는 별도 git 저장소라 여기서 관리하지 않음
+Teojabang-FE/
