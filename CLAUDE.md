@@ -1,6 +1,6 @@
 # AI 코딩 어시스턴트 지침 — 터잡앙 (FE + BE)
 
-> 이 파일은 **코딩 작업용** 컨텍스트다. 프론트엔드 상세는 [FE README](./README.md), UI·디자인 상세는 [DESIGN.md](./DESIGN.md) 참고.
+> 이 파일은 **코딩 작업용** 컨텍스트다. UI·디자인 상세는 [DESIGN.md](./DESIGN.md) 참고.
 
 ---
 
@@ -74,7 +74,8 @@ src/                         # frontend
 ├── types/index.ts
 ├── data/mockHouses.ts       # 오프라인 데모용, 실사용 경로 아님
 ├── utils/                   # scoring, costCalculator, visitStorage, format
-└── components/              # ConditionForm, RankingResult, CostReport, VisitApplication, HouseRegister
+├── components/              # 페이지 간 재사용 UI
+└──pages/                    # ConditionsPage.tsx, RankingPage.tsx, CostPage.tsx, VisitPage.tsx
 
 backend/                     # 백엔드 (별도 레포: Teojabang-BE)
 ├── server.py                # GET /houses, POST /analyze
@@ -118,7 +119,7 @@ backend/                     # 백엔드 (별도 레포: Teojabang-BE)
 - 4단계 플로우가 깨지지 않는지, `types/index.ts`/utils 시그니처가 호환되는지 확인.
 - 백엔드 변경 시 `uvicorn --reload` 재시작 + `curl localhost:8000/houses` 정상 응답 확인.
 - 프론트 변경 시 `npm run build` / `npm run lint` 통과 확인.
-- API 키·비밀값 커밋 금지. **git commit/push는 사용자가 직접 실행.**
+- API 키·비밀값 커밋 금지.
 
 ---
 
